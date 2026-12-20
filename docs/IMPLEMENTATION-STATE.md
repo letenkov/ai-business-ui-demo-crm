@@ -11,3 +11,5 @@
 Ветка `chore/project-bootstrap`. Изменены .gitignore и LICENSE. Добавлены PLAN.md, AGENTS.md, документы в docs/, index.html, package.json, package-lock.json, tsconfig.json, test.mjs, src/ и vendor/ui.tgz. README сохранён.
 
 Далее — заменить учебный реестр экраном «Клиенты». Проверка чистого клона и GitHub Actions запланированы на этап 4.
+
+[Коммит реализации 40e1b17](https://github.com/letenkov/ai-business-ui-demo-crm/commit/40e1b17463209e86f677712debc1198a1b6446ed) отправлен в origin. Открыт [PR #1](https://github.com/letenkov/ai-business-ui-demo-crm/pull/1) в main. Включение PLAN.md и vendor/ui.tgz проверено через git ls-files.
