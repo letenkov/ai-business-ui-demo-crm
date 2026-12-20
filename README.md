@@ -1,5 +1,7 @@
 # CRM · Карточка клиента
 
+**[Открыть демо CRM](https://letenkov.github.io/ai-business-ui-demo-crm/)**
+
 Найдите клиента по части названия, проверьте контакт и вернитесь к той же строке списка с клавиатуры. Демо построено на React, TypeScript, Vite и [AI Business UI 1.0.0](https://github.com/letenkov/ai-business-ui/releases/tag/v1.0.0).
 
 ![Список из трёх клиентов со статусами и фокусом в поле поиска, тема emerald](docs/screenshots/emerald-1440-list.png)
@@ -49,7 +51,7 @@ npm run test:e2e
 
 Для просмотра сборки выполните `npm run preview` и откройте [локальную страницу проекта](http://localhost:4173/ai-business-ui-demo-crm/). При занятом порте используйте адрес из вывода Vite. В разработке приложение доступно от корня, в сборке — по пути `/ai-business-ui-demo-crm/`.
 
-[GitHub Actions](.github/workflows/ci.yml) проверяет PR в main и изменения main. [Инструкция для GitHub Pages](docs/PAGES.md) описывает отдельное включение публикации и откат.
+[GitHub Actions](.github/workflows/ci.yml) проверяет PR в main и изменения main. После успешной проверки main обновляется [демо на GitHub Pages](https://letenkov.github.io/ai-business-ui-demo-crm/). [Управление публикацией и откат](docs/PAGES.md).
 
 ## Устройство проекта
 

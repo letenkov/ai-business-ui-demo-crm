@@ -58,3 +58,15 @@ PR #1 объединён с main после согласования. Merge-ко
 [Коммит 93ecec9](https://github.com/letenkov/ai-business-ui-demo-crm/commit/93ecec97ac4c77cf991b49eef777d6e11dc4435f) отправлен в [PR #4](https://github.com/letenkov/ai-business-ui-demo-crm/pull/4). В чистом клоне этой ветки с GitHub без соседних проектов прошли проверка SHA-256, npm ci --prefer-offline --no-audit, npm ls react react-dom (одна пара 19.3.1), npm test (4/4), npm run build, сравнение public/licenses.txt с dist/licenses.txt, npm run test:e2e (11/11) и PW_PREVIEW=1 npm run test:e2e (12/12). После проверок Git не показал изменений.
 
 [GitHub Actions на Ubuntu для 93ecec9](https://github.com/letenkov/ai-business-ui-demo-crm/actions/runs/50658815140) завершился успешно. Verify прошёл за 1 мин 17 с, deploy пропущен. Этапы 4.1–4.5 выполнены. Для 4.6–4.7 требуются слияние PR, проверка CI main и отдельное согласование размещения. Демо пока не опубликовано.
+
+### 20.12.2026 · Публикация на GitHub Pages
+
+[PR #4](https://github.com/letenkov/ai-business-ui-demo-crm/pull/4) объединён с main в [f888ebf](https://github.com/letenkov/ai-business-ui-demo-crm/commit/f888ebfc10bcdd77b15ff0d4deec125c6bce6460). [CI main](https://github.com/letenkov/ai-business-ui-demo-crm/actions/runs/50659392094) прошёл до включения публикации, deploy был пропущен.
+
+После согласования проверены источник GitHub Actions и ограничение окружения github-pages веткой main. Установлена переменная репозитория `PAGES_ENABLED=true`. В [запуске 50659643082](https://github.com/letenkov/ai-business-ui-demo-crm/actions/runs/50659643082) прошли verify и deploy. GitHub подтвердил размещение 8708839992 для SHA `f888ebfc10bcdd77b15ff0d4deec125c6bce6460`.
+
+- [Публичный сайт](https://letenkov.github.io/ai-business-ui-demo-crm/) проверен по HTTPS. HTML, JS, CSS и licenses.txt вернули HTTP 200 и побайтово совпали с файлами локальной сборки dist/.
+- Во временном каталоге запущены тесты из tests/ с baseURL публичного сайта без локального webServer. Chromium прошёл 12/12 за 25,6 с, включая перезагрузку, клавиатурный маршрут и обе темы при 200%.
+- Откат не потребовался. После слияния документации нужно проверить автоматическую публикацию следующего SHA.
+
+[Обновление документации 10b38b3](https://github.com/letenkov/ai-business-ui-demo-crm/commit/10b38b315cb39a7a785f3738a498c35299ed90ec) отправлено в [PR #5](https://github.com/letenkov/ai-business-ui-demo-crm/pull/5).
