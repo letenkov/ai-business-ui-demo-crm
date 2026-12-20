@@ -54,3 +54,7 @@ PR #1 объединён с main после согласования. Merge-ко
 - В .github/workflows/ci.yml добавлены проверки и условная публикация. actionlint прошёл. В репозитории переменная PAGES_ENABLED не задана. Настройки Pages не менялись.
 - Обновлены README и AGENTS.md. Добавлены [инструкция](PAGES.md) и public/licenses.txt. Локальные ссылки и пути трёх снимков проверены.
 - npm run build и PW_PREVIEW=1 npm run test:e2e прошли локально, 12 из 12. Публикация и проверка публичного адреса остаются отдельным шагом.
+
+[Коммит 93ecec9](https://github.com/letenkov/ai-business-ui-demo-crm/commit/93ecec97ac4c77cf991b49eef777d6e11dc4435f) отправлен в [PR #4](https://github.com/letenkov/ai-business-ui-demo-crm/pull/4). В чистом клоне этой ветки с GitHub без соседних проектов прошли проверка SHA-256, npm ci --prefer-offline --no-audit, npm ls react react-dom (одна пара 19.3.1), npm test (4/4), npm run build, сравнение public/licenses.txt с dist/licenses.txt, npm run test:e2e (11/11) и PW_PREVIEW=1 npm run test:e2e (12/12). После проверок Git не показал изменений.
+
+[GitHub Actions на Ubuntu для 93ecec9](https://github.com/letenkov/ai-business-ui-demo-crm/actions/runs/50658815140) завершился успешно. Verify прошёл за 1 мин 17 с, deploy пропущен. Этапы 4.1–4.5 выполнены. Для 4.6–4.7 требуются слияние PR, проверка CI main и отдельное согласование размещения. Демо пока не опубликовано.
