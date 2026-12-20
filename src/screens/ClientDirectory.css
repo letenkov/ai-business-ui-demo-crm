@@ -49,3 +49,7 @@ body {
   outline: 3px solid var(--abu-color-focus);
   outline-offset: 3px;
 }
+
+.client-list button, .client-card h2, .client-card button {
+  scroll-margin-block: 0.75rem;
+}
