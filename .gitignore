@@ -61,6 +61,7 @@ web_modules/
 
 # Output of 'npm pack'
 *.tgz
+!/vendor/ui.tgz
 
 # Yarn Integrity file
 .yarn-integrity
@@ -155,3 +156,7 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Browser test output
+/test-results/
+/playwright-report/
