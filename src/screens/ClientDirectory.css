@@ -1,0 +1,51 @@
+body {
+  margin: 0;
+}
+
+.result-count {
+  color: var(--abu-color-muted);
+  margin: 0;
+}
+
+.client-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.client-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding-block: 0.75rem;
+  border-bottom: 1px solid var(--abu-color-border);
+}
+
+.client-list li:last-child {
+  border: 0;
+  padding-bottom: 0;
+}
+
+.client-card {
+  margin-top: var(--abu-size-grid-gap);
+  padding: var(--abu-size-panel-padding);
+  border-inline-start: 4px solid var(--abu-color-primary);
+  background: var(--abu-color-surface);
+  border-radius: var(--abu-size-panel-radius);
+}
+
+.client-card h2 {
+  width: fit-content;
+  margin: 0 0 1rem;
+}
+
+.release-link {
+  color: var(--abu-color-primary);
+}
+
+.client-card h2:focus, .release-link:focus-visible {
+  outline: 3px solid var(--abu-color-focus);
+  outline-offset: 3px;
+}

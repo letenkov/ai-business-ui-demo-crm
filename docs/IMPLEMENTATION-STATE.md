@@ -13,3 +13,15 @@
 Далее — заменить учебный реестр экраном «Клиенты». Проверка чистого клона и GitHub Actions запланированы на этап 4.
 
 [Коммит реализации 40e1b17](https://github.com/letenkov/ai-business-ui-demo-crm/commit/40e1b17463209e86f677712debc1198a1b6446ed) отправлен в origin. Открыт [PR #1](https://github.com/letenkov/ai-business-ui-demo-crm/pull/1) в main. Включение PLAN.md и vendor/ui.tgz проверено через git ls-files.
+
+PR #1 объединён с main после согласования. Merge-коммит [bb09fe5](https://github.com/letenkov/ai-business-ui-demo-crm/commit/bb09fe573fa8d282972789ce552ac5acc2041d3c).
+
+## 20.12.2026 · Этап 2. Клиенты
+
+Ветка `feat/client-directory` от bb09fe5. В index.html, src/App.tsx и src/theme/config.ts настроены заголовок, меню, две темы и память страницы. В src/adapters/clients.ts и src/screens/ClientDirectory.tsx реализованы фильтр, список, карточка и возврат фокуса. Добавлены ClientDirectory.css и src/vite-env.d.ts для типизации CSS. Учебный Records удалён вместе с адаптером. Обновлён test.mjs.
+
+- npm test прошёл 4 из 4 тестов. npm run build прошёл со строгой проверкой типов. Проверены публичные импорты и отсутствие зависимостей от Records.
+- Временный сценарий Playwright в Chrome прошёл на 360, 768 и 1440 px в emerald и indigo. Проверены поиск, Tab и Enter, фокус заголовка и возврат, повторное открытие, резервный фокус в поиске при disabled у исходной кнопки, отсутствие контакта, пустой результат и очистка. Смена темы и переход в «О проекте» сохраняют выбор, перезагрузка сбрасывает состояние.
+- Просмотрены снимки списка и карточки. Браузерные действия автоматизированы. Полный ручной проход и реальный масштаб 200% остаются в приёмке этапа 3, как и постоянный набор Playwright с отрицательным контролем. Ограничений публичного API для данного экрана не обнаружено.
+
+[Коммит реализации 9aef26e](https://github.com/letenkov/ai-business-ui-demo-crm/commit/9aef26e2e3c5337d539e5d81afd794940722648f) отправлен в origin. Открыт [PR #2](https://github.com/letenkov/ai-business-ui-demo-crm/pull/2) в main.
