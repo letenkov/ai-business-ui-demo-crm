@@ -6,7 +6,8 @@
     "dev": "vite",
     "test": "node --test test.mjs",
     "build": "tsc --noEmit && vite build",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "preview": "vite preview"
   },
   "dependencies": {
     "@letenkov/ai-business-ui": "file:vendor/ui.tgz",

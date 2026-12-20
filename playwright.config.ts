@@ -1,9 +1,13 @@
 import { defineConfig } from '@playwright/test'
 
-const baseURL = 'http://127.0.0.1:5188'
+const preview = process.env.PW_PREVIEW === '1'
+const port = preview ? 4188 : 5188
+const path = preview ? '/ai-business-ui-demo-crm/' : '/'
+const baseURL = `http://127.0.0.1:${port}${path}`
 
 export default defineConfig({
   testDir: './tests',
+  testIgnore: preview ? [] : ['**/pages.spec.ts'],
   forbidOnly: true,
   reporter: 'list',
   use: {
@@ -13,7 +17,7 @@ export default defineConfig({
     screenshot: 'only-on-failure',
   },
   webServer: {
-    command: 'npm run dev -- --host 127.0.0.1 --port 5188 --strictPort',
+    command: `npm run ${preview ? 'preview' : 'dev'} -- --host 127.0.0.1 --port ${port} --strictPort`,
     url: baseURL,
     reuseExistingServer: false,
   },

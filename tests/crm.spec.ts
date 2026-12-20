@@ -45,7 +45,7 @@ async function checkLayout(page: Page) {
 }
 
 test.beforeEach(async ({ page }) => {
-  await page.goto('/')
+  await page.goto('./')
   await expect(page.getByRole('heading', { level: 1, name: 'Клиенты' })).toBeVisible()
 })
 
