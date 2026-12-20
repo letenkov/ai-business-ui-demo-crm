@@ -45,3 +45,16 @@ PR #1 объединён с main после согласования. Merge-ко
 [PR #2](https://github.com/letenkov/ai-business-ui-demo-crm/pull/2) объединён с main, [merge-коммит 9b3827c](https://github.com/letenkov/ai-business-ui-demo-crm/commit/9b3827c943a93c3797c8f45de1f9b4dbf4c5b0d6). Повторно прошли npm test (4/4), npm run build и npm run test:e2e (11/11 в Chromium, 7,3 с).
 
 После восстановления доступа к окну Google Chrome 159.0.8154.110 на macOS выполнен интерактивный проход A–H через системное управление клавиатурой с проверкой дерева доступности. Временные фреймы задавали ширины 360, 768 и 1440 CSS px при высоте 900 px. В каждой ширине и теме проверены A–D. В отдельной вкладке без фрейма дополнительно проверены смена клиента, отсутствие чужого контакта, темы, «О проекте», возврат и перезагрузка. При масштабе окна Chrome 200% повторены A–D в обеих темах, затем восстановлено 100%. Проверка геометрии и перекрытий дополнялась Playwright и просмотром снимков. Отклонений не обнаружено. Открытый ранее пункт ручного прохода закрыт.
+
+## 20.12.2026 · Этап 4. Подготовка GitHub Pages
+
+[PR #3](https://github.com/letenkov/ai-business-ui-demo-crm/pull/3) объединён с main в [7b540fe](https://github.com/letenkov/ai-business-ui-demo-crm/commit/7b540feea392698c7bad06422f4643fccda8155b). От него создана ветка `ci/github-pages`.
+
+- vite.config.ts задаёт корень для разработки и префикс проекта для сборки и preview. Обновлены package.json, tsconfig.json, playwright.config.ts и tests/crm.spec.ts. В tests/pages.spec.ts проверяются ресурсы и повторная загрузка.
+- В .github/workflows/ci.yml добавлены проверки и условная публикация. actionlint прошёл. В репозитории переменная PAGES_ENABLED не задана. Настройки Pages не менялись.
+- Обновлены README и AGENTS.md. Добавлены [инструкция](PAGES.md) и public/licenses.txt. Локальные ссылки и пути трёх снимков проверены.
+- npm run build и PW_PREVIEW=1 npm run test:e2e прошли локально, 12 из 12. Публикация и проверка публичного адреса остаются отдельным шагом.
+
+[Коммит 93ecec9](https://github.com/letenkov/ai-business-ui-demo-crm/commit/93ecec97ac4c77cf991b49eef777d6e11dc4435f) отправлен в [PR #4](https://github.com/letenkov/ai-business-ui-demo-crm/pull/4). В чистом клоне этой ветки с GitHub без соседних проектов прошли проверка SHA-256, npm ci --prefer-offline --no-audit, npm ls react react-dom (одна пара 19.3.1), npm test (4/4), npm run build, сравнение public/licenses.txt с dist/licenses.txt, npm run test:e2e (11/11) и PW_PREVIEW=1 npm run test:e2e (12/12). После проверок Git не показал изменений.
+
+[GitHub Actions на Ubuntu для 93ecec9](https://github.com/letenkov/ai-business-ui-demo-crm/actions/runs/50658815140) завершился успешно. Verify прошёл за 1 мин 17 с, deploy пропущен. Этапы 4.1–4.5 выполнены. Для 4.6–4.7 требуются слияние PR, проверка CI main и отдельное согласование размещения. Демо пока не опубликовано.
