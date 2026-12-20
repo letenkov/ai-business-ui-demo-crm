@@ -68,3 +68,5 @@ PR #1 объединён с main после согласования. Merge-ко
 - [Публичный сайт](https://letenkov.github.io/ai-business-ui-demo-crm/) проверен по HTTPS. HTML, JS, CSS и licenses.txt вернули HTTP 200 и побайтово совпали с файлами локальной сборки dist/.
 - Во временном каталоге запущены тесты из tests/ с baseURL публичного сайта без локального webServer. Chromium прошёл 12/12 за 25,6 с, включая перезагрузку, клавиатурный маршрут и обе темы при 200%.
 - Откат не потребовался. После слияния документации нужно проверить автоматическую публикацию следующего SHA.
+
+[Обновление документации 10b38b3](https://github.com/letenkov/ai-business-ui-demo-crm/commit/10b38b315cb39a7a785f3738a498c35299ed90ec) отправлено в [PR #5](https://github.com/letenkov/ai-business-ui-demo-crm/pull/5).
