@@ -37,3 +37,5 @@ PR #1 объединён с main после согласования. Merge-ко
 - За прогон получено 26 PNG. Просмотрены в том числе [список](screenshots/emerald-1440-list.png), [карточка](screenshots/emerald-360-card.png) и [пустой результат](screenshots/indigo-768-empty.png). Эти три снимка сохранены для README.
 - Ручное управление браузером в сессии недоступно. Просмотр снимков выполнен отдельно от автоматизированных действий. Полный ручной проход A–H остаётся открытым.
 - Итоговый npm run test:e2e в Chromium 161.0.8219.4 (Playwright 1.66.1) прошёл 11 из 11 тестов за 12,2 с. Дополнительный Headless Shell в этом прогоне не использовался.
+
+[Коммит этапа 3 bee083f](https://github.com/letenkov/ai-business-ui-demo-crm/commit/bee083fd80cf55c60e5fa7956e607de7668512ad) отправлен в origin. Открыт [черновик PR #3](https://github.com/letenkov/ai-business-ui-demo-crm/pull/3) в main с зависимостью от PR #2.
